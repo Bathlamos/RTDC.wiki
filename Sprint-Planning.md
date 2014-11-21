@@ -28,3 +28,4 @@ Les tâches comprends, mais ne se limitent pas à:
 * Rencontre d'élicitation (préparation)
 * Obtention de la clé pour les locaux
 * [Brouillon des parties du livrable 0](https://github.com/Bathlamos/RTDC/wiki/0%3A-%22Coup-d%E2%80%99envoi%22-%26-Inscription)
+* Langue du projet
