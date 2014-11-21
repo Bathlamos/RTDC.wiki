@@ -19,7 +19,7 @@ _Ci-dessous se retrouve l'agenda de notre prochaine rencontre._
 
 30 min - Discussion des tâches à accomplir et des tâches qui seront réalisées 
 
-Les tâches comprends, mais ne se limitent pas à:
+Les tâches comprennent, mais ne se limitent pas à:
 
 * Nom d'équipe et de projet
 * [Distribution des rôles du projet](https://github.com/Bathlamos/RTDC/wiki/0%3A-%22Coup-d%E2%80%99envoi%22-%26-Inscription#plan-du-projet-7-courts-paragraphes-un-paragraphe-devrait-%C3%AAtre-d%C3%A9di%C3%A9-aux-r%C3%B4les-les-six-autres-devraient-%C3%AAtre-d%C3%A9di%C3%A9s-aux-six-d%C3%A9finitions-dit%C3%A9ration)
