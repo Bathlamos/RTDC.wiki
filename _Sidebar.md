@@ -1,6 +1,7 @@
 **Administratif**
 
 * [[Horaires]]
+* [[Sprint Planning]]
 
 **Livrables**
 
