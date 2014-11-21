@@ -6,19 +6,19 @@ _Chaque itération doit comprendre un rapport de statut du projet, à l'exceptio
 
 **Itération**: \<l’itération que décrit ce rapport de la situation\>
 
-**Statut de la mise en œuvre**
+## Statut de la mise en œuvre
  
 Dans une phrase ou deux, décrivez brièvement ce qui peut être actuellement mis en marche pour faire une démonstration du système. En autres mots, qu’est-ce qui est maintenant disponible pour une revue par le client ou une mise à l’essai par le groupe de développement?
  
 Attachez ou incluez quelques exemples d’instantanés de l’écran pour illustrer ce progrès.
  
-**Points clés**
+## Points clés
  
 Dressez une liste des items importants : Percées, réussites, décisions importantes, ou changements apportés au plan du projet.
  
 Par rapport à votre horaire, êtes-vous à temps, en avance, ou en retard?
  
-**Liste des risques ou des problèmes**
+## Liste des risques ou des problèmes
  
 Dans le tableau suivant, dressez la liste de tous les risques ou les problèmes qui doivent être gérés et qui sont primordiaux au succès du projet.
  
@@ -36,7 +36,7 @@ Si vous en avez plus, c’est parce que votre projet est dans de beaux draps ou 
 |---|---|---|---|
 |   |   |   |   |
 
-**Tâches en cours ou complétées durant cette itération**
+## Tâches en cours ou complétées durant cette itération
  
 Dressez la liste des tâches sur lesquelles chaque membre du groupe a travaillé durant la dernière itération.
 
@@ -44,7 +44,7 @@ Dressez la liste des tâches sur lesquelles chaque membre du groupe a travaillé
 |---|---|---|---|
 |   |   |   |   |                             
 
-**Tâches sur lesquelles un travail sera fait durant la prochaine itération**
+## Tâches sur lesquelles un travail sera fait durant la prochaine itération
  
 Énumérez les tâches sur lesquelles chaque membre du groupe travaillera durant cette itération.
 
