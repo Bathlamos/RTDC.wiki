@@ -1,3 +1,7 @@
+**Administratif**
+
+* [[Horaires]]
+
 **Livrables**
 
 * [[0: "Coup d’envoi" & Inscription]]
@@ -8,6 +12,3 @@
 * [[5: "Beta" & Rapport d'assurance qualité]]
 * [[6: "Déployé" & Rapport final]]
 
-**Administratif**
-
-* [[Horaires]]
