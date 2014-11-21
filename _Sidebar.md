@@ -5,6 +5,7 @@
 
 **Livrables**
 
+* [[Rapport de statut du projet]]
 * [[0: "Coup d’envoi" & Inscription]]
 * [[1: "Approbation" & Définition]]
 * [[2: "Hello World" & Analyse des besoins]]
