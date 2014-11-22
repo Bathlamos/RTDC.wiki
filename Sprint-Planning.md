@@ -1,8 +1,8 @@
 _Ci-dessous se retrouve l'agenda de notre prochaine rencontre._ 
 
 * **Sprint:** 1
-* **Date:** 24 novembre 2014
-* **Heure:** 7:00 pm
+* **Date:** 23 novembre 2014
+* **Heure:** 7:30 pm
 * **Lieu:** Skype
 
 # Rétrospective
