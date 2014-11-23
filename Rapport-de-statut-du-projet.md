@@ -1,4 +1,4 @@
-_Chaque itération doit comprendre un rapport de statut du projet, à l'exception de l'itération 0_
+_Chaque itération doit comprendre un rapport de statut du projet, à l'exception des itérations 0 et 6_
 
 # Gabarit du Rapport de la situation
  
