@@ -6,7 +6,7 @@
 
 **Iterations**
 
-* [[0: Subscription]]
+* [[0: "Kickoff" & Registration]]
 * [[1: "Approved" & Definition]]
 * [[2: "Hello World" & Requirements Analysis]]
 * [[3: "Démo" & Plan d'assurance qualité]]
