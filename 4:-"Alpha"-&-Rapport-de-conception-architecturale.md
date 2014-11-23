@@ -43,6 +43,8 @@ Des copies d’écran pour illustrer le progrès actuel de votre système devrai
 
 Maintenant que vous avez complètement décrit l’architecture et la conception du système, vous devriez avoir un plan de projet complet qui énumère toutes les tâches qu’il vous reste à faire pour votre projet (et la personne qui les fera). Idéalement, la charge de travail serait séparée de façon à ce qu’aucune tâche ne prenne plus d’une semaine à compléter.
 
+***
+
 # Rapport d’assurance qualité
 
 Incluez un rapport d’essai (de une à deux pages en longueur) qui reflète le statut actuel de votre système Alpha. Le rapport devrait inclure une brève description de la version testée. Indiquez clairement quelle version s’est faite testée (date et numéro de construction) ainsi que les besoins que cette version devait adresser par rapport aux cas d’utilisation et aux besoins non-fonctionnels. Par la suite, passez en revue les tests utilisés pour vérifier votre système. Pour chaque test, vous pouvez indiquer si il a été mis en œuvre (Pouvez-vous faire fonctionner l’essai?) et si le système a passé le test. Vous devriez également résumer le statut des bogues. Combien en avez-vous trouvés? Quelle est leur sévérité? À quel point avez-vous réussi à les trouver et à les réparer?
