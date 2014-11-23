@@ -6,7 +6,7 @@
 
 **Itérations**
 
-* [[0: "Coup d’envoi" & Inscription]]
+* [[0: "Subscription]]
 * [[1: "Approved" & Definition]]
 * [[2: "Hello World" & Analyse des besoins]]
 * [[3: "Démo" & Plan d'assurance qualité]]
