@@ -2,6 +2,7 @@
 
 * [[Horaires]]
 * [[Sprint Planning]]
+* [[Références]]
 
 **Livrables**
 
