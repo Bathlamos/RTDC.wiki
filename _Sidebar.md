@@ -4,7 +4,7 @@
 * [[Sprint Planning]]
 * [[Références]]
 
-**Livrables**
+**Itérations**
 
 * [[Rapport de statut du projet]]
 * [[0: "Coup d’envoi" & Inscription]]
