@@ -7,7 +7,7 @@
 **Itérations**
 
 * [[0: "Coup d’envoi" & Inscription]]
-* [[1: "Approbation" & Définition]]
+* [[1: "Approved" & Definition]]
 * [[2: "Hello World" & Analyse des besoins]]
 * [[3: "Démo" & Plan d'assurance qualité]]
 * [[4: "Alpha" & Rapport de conception architecturale]]
