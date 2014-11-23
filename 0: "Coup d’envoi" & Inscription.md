@@ -1,25 +1,24 @@
-# Itération 0: 'Coup d'envoie' & Inscription
-_semaine 2, semestre 1_
+Itération 0 consiste d'un premier brouillon de la définition du projet, tel que décrit ci-dessous. 
 
-## Gabarit de définition du projet
+# Gabarit de définition du projet
  
 Remplissez de votre mieux les sections ci-dessous. Dans votre premier brouillon, on ne s’attend pas à ce que vous fournissez des réponses exactes à toutes les questions. Vos réponses ne seront certainement pas détaillées. Mais ce brouillon permettra à structurer notre dialogue afin que vous, nous, et votre client compreniez bien votre projet. Le but de cette section est l’approbation de la proposition avant la fin de la première itération. Je vous prie de ne pas dépasser les consignes en ce qui a trait à la longueur de chaque section.
  
-### Titre
+## Titre
  
 Fournissez un court titre qui sera utilisé pour identifier et référencier votre projet ainsi que votre équipe.
  
-### Membres de l’équipe
+## Membres de l’équipe
  
 Fournissez le nom plein, le numéro étudiant, et le courriel de chaque membre de l’équipe.
  
-### Client (1 paragraphe)
+## Client (1 paragraphe)
  
 Quel individu ou organisation requiert la création de ce système? Quel type de commerce pratiquent-ils?
  
 Identifiez un individu qui remplira et signera votre formulaire d’évaluation du client. Incluez un numéro de téléphone ou une adresse courriel où on peut  rejoindre cette personne. Fournissez une brève explication qui justifie pourquoi elle devrait incarner ce rôle.
  
-### Objectifs (1 paragraphe)
+## Objectifs (1 paragraphe)
  
 Pourquoi est-ce que le projet est important ou utile à votre client? Quels bénéfices en tireront-ils?
  
@@ -27,7 +26,7 @@ Quels sont les conditions clés auxquelles le projet doit satisfaire pour être 
  
 À présent, cet aspect est le plus important pour votre projet. C’est également un aspect que vous devriez garder en tête à chaque fois que vous devriez prendre une décision critique au fur et à mesure que le projet avance. Dans un paragraphe, vous définissez la vision commune stipulant ce que vous voulez accomplir et comment vous projetez travailler en équipe avec votre client. En plus du paragraphe, vous pourrez décider de créer une Chartre de projet ou une Mission de projet (mais ce n’est pas requis). Si vous en créer et que vous aimerez que je la révise, pour pouvez l’attacher à la proposition sous forme d’appendice.
  
-### Système (2 à 3 paragraphes, modèle de diagramme de cas d’utilisation, scénarimage ou exemple de maquette de système)
+## Système (2 à 3 paragraphes, modèle de diagramme de cas d’utilisation, scénarimage ou exemple de maquette de système)
  
 Dessinez un diagramme simple de cas d’utilisation qui identifie les agents clés qui interagiront avec le système; ce diagramme devrait également identifier la fonctionnalité principale que le système fournira. Faites un diagramme simple car vous allez sans doute en faire une mise à jour plus détaillée plus tard dans votre rapport d’analyse.
  
@@ -35,11 +34,11 @@ Expliquez comment le système serait utilisé en faisant une maquette d’un sc�
  
 Rédigez un ou deux paragraphes de documentation afin que le diagramme de cas d’utilisation et la maquette soient facilement compris.
  
-### Description d’architecture (1 paragraphe ainsi qu’un diagramme de déploiement)
+## Description d’architecture (1 paragraphe ainsi qu’un diagramme de déploiement)
  
 De quel type de système s’agit-il? Client-serveur, pilote de périphérique, serveur Web? Quelles sont les composantes clés du système? Comment seront-elles déployées? Illustrez à l’aide d’un diagramme de déploiement quels processus et/ou composantes fonctionneront sur quelles machines et comment ils seront connectés. Limitez-vous à l’essentiel car vous fournirez des descriptions plus détaillées dans votre rapport de conception. Cependant, assurez-vous que cette partie du projet reflète les croyances du client en ce qui a trait au système en son essentiel.
  
-### Évaluation de risque (3 courts paragraphes)
+## Évaluation de risque (3 courts paragraphes)
  
 Les items que vous identifiez devraient être nommés et suivis dans votre rapport de statut du projet.
  
@@ -49,7 +48,7 @@ Quels défis organisationnels en ce qui a trait à votre groupe et votre environ
  
 Quels défis de déploiement devront être résolus, adressés ou gérés afin que vous puissiez démontrer un progrès et déployer le système à votre client?
  
-### Évaluation d’impacte (3 courts paragraphes)
+## Évaluation d’impacte (3 courts paragraphes)
  
 Les items que vous identifiez dans cette section démontrent que vous aviez considéré l’impacte possible du système que vous construisez tout comme une personne ayant un permis l’identifiant comme ingénieur professionnel (P. Eng) le ferait. En tant que gradués d’un programme de génie logiciel certifié, vous serez éligibles à appliquer pour l’appellation P. Eng. (visiter le site Web http://www.peo.on.ca pour plus de renseignements). Considérez chacun des éléments suivants et identifiez brièvement les éléments pertinents par rapport à votre projet (vous donnerez des réponses beaucoup plus détaillées dans votre rapport final).
  
@@ -65,7 +64,7 @@ Communauté d’utilisateurs – Quel serait l’impacte du système sur la comm
  
 Impacte financier – Quelles sont les implications financières du déploiement et de l’entretien de votre système pour votre équipe, votre client, ses utilisateurs, et la société en général?
  
-### Plan du projet (7 courts paragraphes. Un paragraphe devrait être dédié aux rôles; les six autres devraient être dédiés aux six définitions d’itération.)
+## Plan du projet (7 courts paragraphes. Un paragraphe devrait être dédié aux rôles; les six autres devraient être dédiés aux six définitions d’itération.)
  
 Assignez à chaque membre de l’équipe un rôle ou une responsabilité principale de la liste ci-dessous. Chaque rôle ne peut être assigné qu’à une personne (vous pourrez avoir plusieurs développeurs en chef, chacun d’eux étant responsable d’une composante différente). Par contre, une personne peut adopter plus d’un rôle. Chaque rôle doit être assigné.
  
