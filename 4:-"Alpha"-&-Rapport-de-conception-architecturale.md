@@ -1,6 +1,6 @@
 The "Alpha" version of the system demonstrates that you have a complete architecture defined and running. All interfaces on all components are implemented and conform to your design report. The actual observed behavior of your system may not be significantly different from your "Demo" version and there will still be significant functionality stubbed out or broken, but it should run off real live data. Your complete test framework will be in place and it will be possible to go through a complete test run and create a quality assurance report although many tests will fail and there will be some tests which can not be done at all. It may be possible to deploy the "Alpha" version to your customer for evaluation but only under carefully controlled conditions which make clear the limitations of the system.
 
-Itération 4 consists of four documents:
+Iteration 4 consists of four documents:
 * [[Project Status Report]]
  * System screen shots
  * Description of the 'Alpha' version of system
