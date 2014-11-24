@@ -1,7 +1,7 @@
 **Administratif**
 
 * [[Sprint Planning]]
-* [[Horaires]]
+* [[Schedules]]
 * [[Références]]
 
 **Iterations**
