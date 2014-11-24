@@ -30,3 +30,4 @@ Les tâches comprennent, mais ne se limitent pas à:
 * [Brouillon des parties du livrable 0](https://github.com/Bathlamos/RTDC/wiki/0: Subscription)
 * Langue du projet: We already know it. Deliberables and talks with QCH are in English.
 * Prototypes papiers?
+* Tester les options de cross compiling
