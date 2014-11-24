@@ -6,7 +6,7 @@ Iteration 3 has four components:
  * Description of the 'Hello World' version of system
 * Quality Assurance Presentation, as described below. (see [[Presentation Guidelines]])
 * Customer Evaluation ([English](https://www.site.uottawa.ca/~lpeyton/Evaluation.doc) | [Français](https://www.site.uottawa.ca/~lpeyton/EvaluationFre.doc))
-* [[Technical Audit]]
+* [[Technical Audit]] (_There will be hands-on review of each project during the semester towards the end of the semester. This will be scheduled individually with each group._)
 
 # Quality Assurance Presentation
 
