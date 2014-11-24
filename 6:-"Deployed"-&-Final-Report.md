@@ -1,6 +1,6 @@
 The "final" version of the system should have been deployed to your customer by this point, although typically its use will still be controlled. There may still be significant work or improvements needed but they should be clearly identified in your defect tracking system and quantified in terms of effort required. The system should be packaged including executables, source code, and documentation. It should be a self-contained bundle complete with instructions so that it would be reasonable for any competent software engineer to take over the project as is. You should have also done a project post mortem that summarizes the achievements of the project, member contributions and the lessons learned.
 
-Iteration 6 has four components:
+Iteration 6 has three components:
 * Final Report, as described below
 * Customer Evaluation ([English](https://www.site.uottawa.ca/~lpeyton/Evaluation.doc) | [Français](https://www.site.uottawa.ca/~lpeyton/EvaluationFre.doc))
 * [[Technical Audit]] (_There will be hands-on review of each project during the semester towards the end of the semester. This will be scheduled individually with each group._)
