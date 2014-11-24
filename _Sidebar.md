@@ -2,7 +2,7 @@
 
 * [[Sprint Planning]]
 * [[Schedules]]
-* [[Références]]
+* [[References]]
 
 **Iterations**
 
