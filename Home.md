@@ -1,3 +1,3 @@
 # RTDC Wiki
 
-Bienvenue au RTDC wiki! C'est ici que nous allons centraliser l'information.
+Welcome to the RTDC wiki! Let's keep all the information centralized here, on GitHub. 
