@@ -88,6 +88,12 @@ Assign each team member a primary role or responsibility from the following list
 
 Briefly in a sentence or two identify the expected state of your project at each milestone in terms of:
 
+Nicolas: Project Manager, iOS
+Philippe: Business Analyst
+Jonathan: Android, Asterisk
+Olivier: Web, Asterisk
+Mathieu: Backend
+
 * What development or deployment environment will be set up
 * What aspects of your system can be demonstrated or tested. 
 * Who has responsibility for deliverables associated with the milestone.
