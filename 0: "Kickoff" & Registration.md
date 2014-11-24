@@ -12,6 +12,12 @@ Provide a short name that will be used to identify and refer to your project and
 
 For each member of your team, list their full name, student number, and email address.
 
+Philippe Legault - 6376254 - plega060@uottawa.ca
+Nicolas Ménard - 6357275 - nmena080@uottawa.ca
+Olivier Clermont - 6445938
+Jonathan Ermel - 6408238
+Mathieu Fortin-Boulay 6571541
+
 ## Customer (1 paragraph):
 
 What person or organization wants the system built. What "business" are they in? 
