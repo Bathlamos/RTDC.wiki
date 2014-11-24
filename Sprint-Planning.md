@@ -31,3 +31,5 @@ Les tâches comprennent, mais ne se limitent pas à:
 * Langue du projet: We already know it. Deliberables and talks with QCH are in English.
 * Prototypes papiers?
 * Tester les options de cross compiling
+* Tester Asterisk
+* Obtenir un serveur de l'université
