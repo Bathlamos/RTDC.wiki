@@ -1,0 +1,7 @@
+The crux of the idea is to have the mid-level and high-level code in a Java library with hooks back to the underlying system. The library can be translated in any language, with a Java GWT server in the backend (though a REST server might be better. Hmm....), and the UI, as well as the local flavor of such things as network communication, cache, databases, sync is implemented manually for each system.
+
+public interface NetworkHook{
+    public void sendMessage(Service service, String data);
+}
+
+Eclipse > GWT SDK, Google Plugin for Eclipse
