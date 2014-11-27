@@ -4,4 +4,6 @@ public interface NetworkHook{
     public void sendMessage(Service service, String data);
 }
 
-Eclipse > GWT SDK, Google Plugin for Eclipse
+Eclipse 
+> GWT SDK, Google Plugin for Eclipse
+> http://developer.android.com/sdk/installing/index.html
