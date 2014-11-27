@@ -5,5 +5,5 @@ public interface NetworkHook{
 }
 
 Eclipse 
-> GWT SDK, Google Plugin for Eclipse
 > http://developer.android.com/sdk/installing/index.html
+> GWT SDK, Google Plugin for Eclipse
