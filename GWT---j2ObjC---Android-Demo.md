@@ -12,3 +12,5 @@ Eclipse
 > GWT SDK, Google Plugin for Eclipse
 
 > http://download.eclipse.org/technology/m2e/releases
+
+> Genymotion + Eclipe plugin, for a faster AVD
