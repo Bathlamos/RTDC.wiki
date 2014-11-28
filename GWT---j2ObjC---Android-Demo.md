@@ -4,6 +4,8 @@ public interface NetworkHook{
     public void sendMessage(Service service, String data);
 }
 
+Ideally, we want to be compatible with Android Gingerbread (http://upload.wikimedia.org/wikipedia/commons/e/ee/Android_historical_version_distribution_-_vector.svg)
+
 Eclipse 
 > http://developer.android.com/sdk/installing/index.html (step 1 and 2 --support library)
 
