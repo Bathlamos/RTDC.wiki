@@ -16,7 +16,7 @@ For each member of your team, list their full name, student number, and email ad
 * Nicolas Ménard - 6357275 - nmena080@uottawa.ca
 * Olivier Clermont - 6445938
 * Jonathan Ermel - 6408238
-* Mathieu Fortin-Boulay 6571541
+* Mathieu Fortin-Boulay 6571541 - mfort059@uottawa.ca
 
 ## Customer (1 paragraph):
 
