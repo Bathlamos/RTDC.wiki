@@ -36,7 +36,7 @@ Throughout the project, we will be interacting with Mr. Alain Mouttham (amouttha
 
 >This is the most critical aspect of your project to grasp right now ... and it is something you should keep in mind every time you face a critical decision or issue as you go through your project. In a single paragraph you are defining the guiding vision for what you want to achieve and how you want to work together as a team and with your customer. In addition to the paragraph, you may decide to create either a Project Charter or a Project Mission statement (but it is not required). If you do, and you would like me to review it, you can attach it as an appendix.
 
-This project will help manage hospital beds in order to have enough available beds to accommodate all admitted patients. This is an attempt to solve bed overflow problems across Canadian hospitals causing long wait times and increased risks of health complications for the patients. Our team members will work closely together to build a quality cross-platform application that will be used by hospital staff to provide and monitor information about patient flow and provide predictions of bed availability.
+This project will help manage hospital beds in order to have enough available beds to accommodate all admitted patients. This is an attempt to solve bed overflow problems across Canadian hospitals causing long wait times and increased health complication risks for the patients. Our team members will work closely together to build a quality cross-platform application that will be used by hospital staff to provide and monitor information about patient flow and provide predictions of bed availability.
 
 ## System (2-3 paragraphs, use case model diagram, storyboard or system mockup example)
 
