@@ -10,7 +10,7 @@ Provide a short name that will be used to identify and refer to your project and
 
 ## Team Members
 
-For each member of your team, list their full name, student number, and email address.
+>For each member of your team, list their full name, student number, and email address.
 
 * Philippe Legault - 6376254 - plega060@uottawa.ca
 * Nicolas Ménard - 6357275 - nmena080@uottawa.ca
@@ -20,9 +20,13 @@ For each member of your team, list their full name, student number, and email ad
 
 ## Customer (1 paragraph):
 
-What person or organization wants the system built. What "business" are they in? 
+>What person or organization wants the system built. What "business" are they in?
 
-Identify a single person who will be filling out and signing your customer evaluation form. Include a phone number or email address where they can be reached and provide a brief justification of why they are suitable for this role.
+>Identify a single person who will be filling out and signing your customer evaluation form. Include a phone number or email address where they can be reached and provide a brief justification of why they are suitable for this role.
+
+The system will be developed for the Queensway Carleton Hospital. Being in the healthcare business, it is their mission to provide excellent care and support to every patient. All this must be done in a timely fashion in order to encourage quick recoveries all while cutting down on operation costs. 
+
+Throughout the project, we will be interacting with Mr. Alain Mouttham (amouttham@rogers.com), an employee of the Queensway Carleton Hospital. Mr. Mouttham holds a Master’s in Computer Science, and is co-founder of startups imGenie and FirstHand Technologies. He also co-authored several healthcare studies, and is now focusing on improving Patient Flow Management. His knowledge of the healthcare system, as well as his technical and management skills makes Mr. Mouttham more than qualified to fill the role of the customer. 
 
 ## Objectives (1 paragraph):
 
@@ -72,28 +76,29 @@ Financial Impact – What are the financial costs of deploying and supporting th
 
 ## Project Plan (7 short paragraphs. One for roles, one each for the six iteration definitions.)
 
-Assign each team member a primary role or responsibility from the following list. Each role below can be assigned to only one person (you may have several lead developers, each responsible for a different component). However, a single person may be responsible for more than one role. All roles must be assigned.
+> Assign each team member a primary role or responsibility from the following list. Each role below can be assigned to only one person (you may have several lead developers, each responsible for a different component). However, a single person may be responsible for more than one role. All roles must be assigned.
 
-* **Project Manager** : Manages project plan, risks, and assignment of tasks to individuals. Primary contact with instructor.
+> * **Project Manager** : Manages project plan, risks, and assignment of tasks to individuals. Primary contact with instructor.
 
-* **Business Analyst** : Manages customer environment, requirements, and traceability. Primary contact with customer.
+> * **Business Analyst** : Manages customer environment, requirements, and traceability. Primary contact with customer.
 
-* **Test Manager** : Manages test plan, test environment, and overall quality assurance, defect tracking and release stabilization.
+> * **Test Manager** : Manages test plan, test environment, and overall quality assurance, defect tracking and release stabilization.
 
-* **Build Manager** : Manages configuration management, system and developer builds, automated build and test , installation script.
+> * **Build Manager** : Manages configuration management, system and developer builds, automated build and test , installation script.
 
-* **Architect** : Manages system architecture, component interfaces, key mechanisms, coding guidelines and technology choices.
+> * **Architect** : Manages system architecture, component interfaces, key mechanisms, coding guidelines and technology choices.
 
-* **Lead Developer for Component X** : Manages design choices, algorithms, implementation details for a particular component.
+> * **Lead Developer for Component X** : Manages design choices, algorithms, implementation details for a particular component.
 
-Briefly in a sentence or two identify the expected state of your project at each milestone in terms of:
+> Briefly in a sentence or two identify the expected state of your project at each milestone in terms of:
 
-Nicolas: Project Manager, iOS
-Philippe: Business Analyst
-Jonathan: Android, Asterisk
-Olivier: Web, Asterisk
-Mathieu: Backend
+> * What development or deployment environment will be set up.
+> * What aspects of your system can be demonstrated or tested.
+> * Who has responsibility for deliverables associated with the milestone.
 
-* What development or deployment environment will be set up
-* What aspects of your system can be demonstrated or tested. 
-* Who has responsibility for deliverables associated with the milestone.
+
+* Nicolas: Project Manager, iOS
+* Philippe: Business Analyst
+* Jonathan: Android, Asterisk
+* Olivier: Web, Asterisk
+* Mathieu: Backend
