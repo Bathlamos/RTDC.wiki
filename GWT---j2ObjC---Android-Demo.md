@@ -6,11 +6,33 @@ public interface NetworkHook{
 
 Ideally, we want to be compatible with Android Gingerbread (http://upload.wikimedia.org/wikipedia/commons/e/ee/Android_historical_version_distribution_-_vector.svg)
 
-Eclipse 
-> http://developer.android.com/sdk/installing/index.html (step 1 and 2 --support library)
+IntelliJ 
 
-> GWT SDK, Google Plugin for Eclipse
+> Download the Android SDK and the GWT SDK
 
-> http://download.eclipse.org/technology/m2e/releases
+> Link them to IntelliJ, after cloning
 
-> Genymotion + Eclipe plugin, for a faster AVD
+> Genymotion, for a faster AVD
+
+### Ambitious Plan for Cross-Compiling
+
+* A Java core library (Jar) will contain a majority of the logic.
+* That library is cross-compiled using GWT and j2ObjC. Our GWT app is entirely client-based.
+* A Couchbase server will contain our database. **This is where ALL to important stuff happens**.
+* A Sync Framework will connect the web clients and the mobile clients to the Couchbase server.
+* A web server may be used to proxy requests, or to send push notifitications. **We do not have any business logic running on that server** (Surprise!! The architecture is upside down).
+* PouchDb, Couchbase-lite-android, and Couchbase-lite-ios are used to connect to the SyncFramework for our different plateforms. They should only sync what they need (i.e. security is an issue here).
+* Push notifications are based on GCM, Apple Push Notifications, and WebSocket/Flash/long-polling.
+
+
+### Advantages of the Ambitious Plan
+
+* All applications work offline automatically.
+* Most code is shared.
+* We use a minimal number of libraries, which reduces development and maintenance.
+* The libraries used are known and tested.
+
+### Potential Drawbacks
+
+* No control over (1) what gets synced (security!), as far as I know and (2) sparing the network connection.
+* High level of abstraction.
