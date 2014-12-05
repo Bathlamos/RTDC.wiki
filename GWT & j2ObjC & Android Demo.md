@@ -6,6 +6,8 @@ public interface NetworkHook{
 
 Ideally, we want to be compatible with Android Gingerbread (http://upload.wikimedia.org/wikipedia/commons/e/ee/Android_historical_version_distribution_-_vector.svg)
 
+jdk 1.7
+
 IntelliJ 
 
 > Download the Android SDK and the GWT SDK
