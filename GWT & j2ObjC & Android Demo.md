@@ -10,6 +10,8 @@ IntelliJ
 
 > Download the Android SDK and the GWT SDK
 
+> Set the GWT variable, then import the project. If setting the variable after importing, restart IntelliJ.
+
 > Link them to IntelliJ, after cloning
 
 > Genymotion, for a faster AVD
