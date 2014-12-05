@@ -27,6 +27,7 @@ IntelliJ
 * A web server may be used to proxy requests, or to send push notifitications. **We do not have any business logic running on that server** (Surprise!! The architecture is upside down).
 * PouchDb, Couchbase-lite-android, and Couchbase-lite-ios are used to connect to the SyncFramework for our different plateforms. They should only sync what they need (i.e. security is an issue here).
 * Push notifications are based on GCM, Apple Push Notifications, and WebSocket/Flash/long-polling.
+* We will use this charming library (https://github.com/goodow/realtime-json) to marshall our data from JSON (for Couchbase) to Java/JS/ObjC and back.
 
 
 ### Advantages of the Ambitious Plan
