@@ -6,7 +6,9 @@ Fill in the following sections, answering the questions as best you can. It is n
 
 ## Title
 
-Provide a short name that will be used to identify and refer to your project and your team.
+>Provide a short name that will be used to identify and refer to your project and your team.
+
+RTDC Project.
 
 ## Team Members
 
@@ -16,7 +18,7 @@ Provide a short name that will be used to identify and refer to your project and
 * Nicolas Ménard - 6357275 - nmena080@uottawa.ca
 * Olivier Clermont - 6445938 - ocler043@uottawa.ca
 * Jonathan Ermel - 6408238 - jerme043@uottawa.ca
-* Mathieu Fortin-Boulay 6571541 - mfort059@uottawa.ca
+* Mathieu Fortin-Boulay - 6571541 - mfort059@uottawa.ca
 
 ## Customer (1 paragraph):
 
@@ -98,9 +100,40 @@ Financial Impact – What are the financial costs of deploying and supporting th
 > * What aspects of your system can be demonstrated or tested.
 > * Who has responsibility for deliverables associated with the milestone.
 
+The project roles have been distributed as follow:
 
-* Nicolas: Project Manager, iOS
-* Philippe: Business Analyst
-* Jonathan: Android, Asterisk
-* Olivier: Web, Asterisk
-* Mathieu: Backend
+* **Project Manager**: Nicolas Ménard
+* **Business Analyst**: Philippe Legault
+* **Test Manager**: Jonathan Ermel
+* **Build Manager**: Olivier Clermont
+* **Architect**: Mathieu Fortin-Boulay
+* **Lead Developer for Client Component**: Olivier Clermont
+ * **Client Application Developer**: Nicolas Ménard
+* **Lead Developer for Server Component**: Mathieu Fortin-Boulay
+ * **Server Component Developers**: Philippe Legault, Jonathan Ermel
+
+The project will take place over a period of 8 months. In the first phase (winter semester), the goal will be to develop the application itself. In second phase (fall semester), the application will be integrated into the Next-Generation Patient Flow Management System and the collection of data will be automated. The project manager will oversee the progress of the project and write the various project status reports. Here is a detailed overview of the progress planned for each iteration:
+
+_**Iteration 1 - Project Definition**_
+
+The project definition is established, and the foundation for the project has been laid. In other words, Asterisk has been installed on a server, the basic code files have been created and the cross-compiling system has been configured. Moreover, a prototype for the web interface will be implemented. The project manager is responsible for the project definition document.
+
+_**Iteration 2 - Requirements Analysis**_
+
+The interface on all platforms (Web, Android & iOS) is complete and mostly functional. Server components behind the functionality of the interface have been implemented. The integration of Asterisk has begun and is well-off. The business analyst is responsible for the analysis report.
+
+_**Iteration 3 - Demo & Quality Assurance Plan**_
+
+The notification feature has been added to the application and Asterisk is fully integrated into the system. A demonstration is made to the client. The build manager is responsible for the quality assurance presentation. 
+
+_**Iteration 4 - Alpha & Architecture Design Report**_
+
+Server component fully supports the Clinical Operations Object Model. The application is integrated into the Next-Generation Patient Flow Management System. The architect is responsible for the design report.
+
+_**Iteration 5 - Beta & Quality Assurance Report**_
+
+The project is almost complete and automatic data input is implemented. This includes the capacity data from the Capacity Management Decision Support System and the demand data from the Demand Management Decision Support System. The test manager is responsible for the quality assurance presentation.
+
+_**Iteration 6 - Deployed & Final Report**_
+
+The project is complete. The application has been packaged and deployed to the customer. The project manager is responsible for the final report.
