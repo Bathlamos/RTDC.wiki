@@ -1,9 +1,9 @@
 _Ci-dessous se retrouve l'agenda de notre prochaine rencontre._ 
 
 * **Sprint:** 3
-* **Date:** 12 janvier 2015
-* **Heure:** 2:30 pm
-* **Lieu:** Table de SITE (Skype pour Philippe)
+* **Date:** 14 janvier 2015
+* **Heure:** 7:30 pm EST (Philippe - 4:30 pm PST)
+* **Lieu:** Skype
 
 # Rétrospective
 
