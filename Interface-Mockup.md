@@ -1,3 +1,5 @@
+[PDF Version](https://github.com/Bathlamos/RTDC/blob/master/wiki/ref/Interface%20Mockup.pdf?raw=true)
+
 # Admin View
 
 ![](https://github.com/Bathlamos/RTDC/blob/master/wiki/img/Mockup/Capacity%20Overview.png)
