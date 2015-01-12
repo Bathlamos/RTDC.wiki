@@ -38,15 +38,19 @@ Throughout the project, we will be interacting with Mr. Alain Mouttham (amouttha
 
 >This is the most critical aspect of your project to grasp right now ... and it is something you should keep in mind every time you face a critical decision or issue as you go through your project. In a single paragraph you are defining the guiding vision for what you want to achieve and how you want to work together as a team and with your customer. In addition to the paragraph, you may decide to create either a Project Charter or a Project Mission statement (but it is not required). If you do, and you would like me to review it, you can attach it as an appendix.
 
-This project will help manage hospital beds in order to have enough available beds to accommodate all admitted patients. This is an attempt to solve bed overflow problems across Canadian hospitals causing long wait times and increased health complication risks for the patients. Our team members will work closely together to build a quality cross-platform application that will be used by hospital staff to provide and monitor information about patient flow and provide predictions of bed availability.
+Bed overflow is an increasing problem in hospitals across Canada.  However, studies suggest that patient flow can be improved by assessing capacity and demand in real-time. Therefore, our team has been given the task of developing a cross-platform tool that helps hospital staff implement the Real-Time Demand Capacity (RTDC) method. The application will help staff monitor bed availability and execute plans to free up beds. In addition to presenting real-time information concerning demand and capacity, the tool will provide unified communications. Once integrated with their system, the Queensway Carleton Hospital will be able to judge the efficiency of the RTDC method. The project shall be deemed successful if it allows users to assess capacity, estimate demand, build and implement plans, evaluate plan execution, and communicate between each other.
 
 ## System (2-3 paragraphs, use case model diagram, storyboard or system mockup example)
 
-Draw a simple use case diagram that identifies the key actors which will interact with the system and identifies the main functionality the system will provide. Keep it simple, you will undoubtedly update and go into more detail later on in your analysis report.
+> Draw a simple use case diagram that identifies the key actors which will interact with the system and identifies the main functionality the system will provide. Keep it simple, you will undoubtedly update and go into more detail later on in your analysis report.
 
-Illustrate what it will be like to interact with the system, by mocking up a storyboard or sequence of user interface screen shots for one or two key scenarios. What will the system do? (Illustrate with an example or two). Again, keep it simple, but make sure it reflects what the customer thinks is the essence of the system.
+> Illustrate what it will be like to interact with the system, by mocking up a storyboard or sequence of user interface screen shots for one or two key scenarios. What will the system do? (Illustrate with an example or two). Again, keep it simple, but make sure it reflects what the customer thinks is the essence of the system.
 
-Write a paragraph or two of documentation so that the use case diagram and mockup are understandable.
+> Write a paragraph or two of documentation so that the use case diagram and mockup are understandable.
+
+There are two main actors in the application. The first is a manager who is responsible for overseeing the capacity and demand of each hospital unit. It is the user that creates action plans, each of which contains a set tasks to execute in order for patients to be discharged. 
+
+The second actor is an employee. Employees work toward completing tasks which were assigned to them or their group by a manager. An employee may require the assistance of another employee in order to complete his/her task. Therefore, the application will provide employees with a method of communicating between each other via messages, voice calls and video calls. 
 
 ## Architecture Description (1 paragraph, and a deployment diagram)
 
@@ -54,29 +58,77 @@ What type of system will this be (client-server, device driver, web server...)? 
 
 ## Risk Assessment (3 short paragraphs)
 
-The items you identify here should be listed and tracked in your project status reports.
+> The items you identify here should be listed and tracked in your project status reports.
 
-What engineering challenges will need to be solved , addressed, or managed in building the system?
+> What engineering challenges will need to be solved , addressed, or managed in building the system?
 
-What organizational challenges, in terms of your group and working environment will need to be solved, addressed, or managed in order to build the system?
+> What organizational challenges, in terms of your group and working environment will need to be solved, addressed, or managed in order to build the system?
 
-What deployment challenges will need to be solved, addressed, or managed in order to demonstrate progress and deploy the system to your customer?
+> What deployment challenges will need to be solved, addressed, or managed in order to demonstrate progress and deploy the system to your customer?
+
+_**Engineering Challenges**_
+
+Multiple engineering challenges will need be solved throughout the development of the RTDC project:
+* **Cross-platform Support:** Developing a web interface and native apps for Android and iOS implies the use a variety of languages. It also extends the number of software versions to test against.  Finally, the interface of the application will need to be adapted for touch input on a variety of screen sizes.
+* **Network Operations:** There is no guarantee that the hospital network will be accessible from all rooms in the building. Therefore, connection lost needs to be taken into account. On the other hand, conflicting changes will need to be resolved when synching data with the database. 
+* **Ease of Use & Sturdiness:** The interface needs to be easy to use for users with no technical background. Furthermore, the application will need to be responsive, especially for network operations. Lastly, exceptions will have to be handled gracefully as the application should always be accessible.
+* **Communication Framework Integration:** Taking advantage of Asterisk will require libraries which can communicate and exchange data with the framework. 
+
+_**Organizational Challenges**_
+
+Undertaking a project of this size presents two major organizational challenges, as described below:
+* Schedule Management: The customer, Prof. Peyton, and team members all have different availability. Thus, meetings and on-site visits to the Queensway Carleton Hospital will have to be well planned to take efficient use of everyone’s time. 
+* Centralization of Information: Information pertinent to the project is spread out to a variety of sources such as websites, emails, text messages, etc. Presentations, documents, code and all other information should be accessible in one place. 
+
+_**Deployment Challenges**_
+
+Demonstrating the progress of the application to the customer presents a few challenges:
+* **Hosting:** The web interface of the application will need to be hosted on a server accessible from the outside. Asterisk will also require hosting for the communications feature to work.
+* **Mobile App Installation:** While Android offers a variety of options for distributing apps for free, iOS requires a paid license. For private distribution (outside the App Store), an Enterprise developer license is necessary.  However, project files can be packaged and shared for demonstration using a Mac and the iOS Simulator (free of charge). 
+* **Integration with Existing System:** The RTDC project is a component of bigger platform known as the Next-generation Patient Flow Management System. Integration with the existing platform may prove difficult. However, it opens the possibility of adding new features such as automatic data input.
 
 ## Impact Assessment (3 short paragraphs)
 
-The items you identify here show that you have taken into account the potential impact of the system you are building in a manner that would be expected of someone who has been licensed as a professional engineer (P. Eng.).  As graduates of a certified software engineering program you will be eligible to apply for the P. Eng. designation (see http://www.peo.on.ca for details). Consider each of the following and identify what is relevant to your project briefly (you will go into much more detail in your final report).
+> The items you identify here show that you have taken into account the potential impact of the system you are building in a manner that would be expected of someone who has been licensed as a professional engineer (P. Eng.).  As graduates of a certified software engineering program you will be eligible to apply for the P. Eng. designation (see http://www.peo.on.ca for details). Consider each of the following and identify what is relevant to your project briefly (you will go into much more detail in your final report).
 
-Legal Issues – Are there any applicable laws or legislation that will be relevant to the use and/or the construction of the system you are building? 
+> Legal Issues – Are there any applicable laws or legislation that will be relevant to the use and/or the construction of the system you are building? 
 
-Standards – What technical standards are relevant to the software system you will build?  These could be government standards, industry standards, or even just conventions that are followed in the market for your system.  Be sure to clearly identify what type of standard you are talking about and who is the relevant authority for the standard.
+> Standards – What technical standards are relevant to the software system you will build?  These could be government standards, industry standards, or even just conventions that are followed in the market for your system.  Be sure to clearly identify what type of standard you are talking about and who is the relevant authority for the standard.
 
-Liability Issues – What is the potential for liability either to yourself or your customer or users of the system, if it is misused or has flaws?
+> Liability Issues – What is the potential for liability either to yourself or your customer or users of the system, if it is misused or has flaws?
 
-Societal Issues – What is the potential for this system to be beneficial or detrimental to society as a whole? 
+> Societal Issues – What is the potential for this system to be beneficial or detrimental to society as a whole? 
 
-User Community – What impact will this system have on the intended user community? 
+> User Community – What impact will this system have on the intended user community? 
 
-Financial Impact – What are the financial costs of deploying and supporting the system for yourself, the customer, users, and society as a whole?
+> Financial Impact – What are the financial costs of deploying and supporting the system for yourself, the customer, users, and society as a whole?
+
+_**Legal Issues**_
+
+The use of the application falls under Ontario’s Personal Health Information Protection Act of 2004 (PHIPA). In short, the collection of personal information requires consent and shall be limited to the strict minimum necessary. Furthermore, security safeguards need to be put in place to protect the information. 
+
+While the RTDC tool facilitates the execution of tasks towards a patient’s discharge, a discharge order is still required as per regulation 965, section 16 of Ontario’s Public Hospitals Act of 1990 (PHA).
+
+The RTDC project source code will be the intellectual property of the student team listed in the Project Title & Team section of this document. The students retain the right to reuse any code as they please, and continue the development of the application once collaboration with the customer is over. Nevertheless, the customer will have access to the code to continue developing the system for production use. The customer may share the code with partners OpenFace / HealthNow for that purpose.
+
+_**Liability Issues**_
+
+Offences to the Personal Health Information Protection Act can result in fines of up to $50,000 for a convicted individual, or $250,000 for corporations. Similarly, offences to the Public Hospitals Act can result in fines between $50 and $1,000 for a convicted individual.
+
+_**Societal Issues**_
+
+The RTDC project has the potential to be very beneficial to society as it may help hospitals increase bed availability. Consequently, hospitals could see reduced wait times, and patients will have a lower risks of health complications while waiting to be discharged. 
+
+_**User Community**_
+
+The intended user community, the hospital staff, may see an increase in productivity and efficiency in their work. 
+
+_**Financial Impact**_
+
+The design and development of the RTDC project will be done free of charge before the end of 2015. Afterwards, support, maintenance and updates through the RTDC team may be done at a fee (to be negotiated).
+The customer or its partners OpenFace / HealthNow are responsible for providing the hardware on which the application will be deployed. This includes servers capable of running Asterisk and the RTDC application, as well as tablets. They are also responsible for the cost of an iOS Developer membership.
+
+As previously mentioned, deployment to iOS devices requires a paid membership to the iOS Developer Program. A personal subscription for distribution through Apple’s App Store can be obtained for $99/year. However, private distribution requires an iOS Developer Enterprise subscription, available for $299/year.
 
 ## Project Plan (7 short paragraphs. One for roles, one each for the six iteration definitions.)
 
@@ -104,27 +156,27 @@ The project roles have been distributed as follow:
 
 * **Project Manager**: Nicolas Ménard
 * **Business Analyst**: Philippe Legault
-* **Test Manager**: Jonathan Ermel
-* **Build Manager**: Olivier Clermont
+* **Test Manager**: Olivier Clermont
+* **Build Manager**: Jonathan Ermel
 * **Architect**: Mathieu Fortin-Boulay
 * **Lead Developer for Client Component**: Olivier Clermont
  * **Client Application Developer**: Nicolas Ménard
 * **Lead Developer for Server Component**: Mathieu Fortin-Boulay
  * **Server Component Developers**: Philippe Legault, Jonathan Ermel
 
-The project will take place over a period of 8 months. In the first phase (winter semester), the goal will be to develop the application itself. In second phase (fall semester), the application will be integrated into the Next-Generation Patient Flow Management System and the collection of data will be automated. The project manager will oversee the progress of the project and write the various project status reports. Here is a detailed overview of the progress planned for each iteration:
+The project will take place over a period of 8 months. In the first phase (winter semester), the goal will be to develop the application itself. In second phase (fall semester), the application will be integrated with the Next-Generation Patient Flow Management System and the collection of data will be automated. The project manager will oversee the progress of the project and write the various project status reports. Here is a detailed overview of the progress planned for each iteration:
 
 _**Iteration 1 - Project Definition**_
 
-The project definition is established, and the foundation for the project has been laid. In other words, Asterisk has been installed on a server, the basic code files have been created and the cross-compiling system has been configured. Moreover, a prototype for the web interface will be implemented. The project manager is responsible for the project definition document.
+The project definition is established, and the foundation for the project has been laid. In other words, Asterisk has been installed on a server, the basic code files have been created and the cross-compiling system has been configured. Moreover, the development of the web client and one tablet client has begun. The project manager is responsible for the project definition document.
 
 _**Iteration 2 - Requirements Analysis**_
 
-The interface on all platforms (Web, Android & iOS) is complete and mostly functional. Server components behind the functionality of the interface have been implemented. The integration of Asterisk has begun and is well-off. The business analyst is responsible for the analysis report.
+The interface of two platforms (Web & Android) is complete and mostly functional. Server components behind the functionality of the interface have been implemented. The integration of Asterisk has begun and is well-off. The business analyst is responsible for the analysis report.
 
 _**Iteration 3 - Demo & Quality Assurance Plan**_
 
-The notification feature has been added to the application and Asterisk is fully integrated into the system. A demonstration is made to the client. The build manager is responsible for the quality assurance presentation. 
+The interface of the remaining tablet client has been implemented. The notification feature has been added to the application and Asterisk is fully integrated into the system. A demonstration is made to the client. The build manager is responsible for the quality assurance presentation.
 
 _**Iteration 4 - Alpha & Architecture Design Report**_
 
