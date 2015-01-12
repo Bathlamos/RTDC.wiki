@@ -3,6 +3,7 @@
 **Administratif**
 
 * [[Sprint Planning]]
+* [[Client Meeting]]
 * [[Schedules]]
 * [[References]]
 
