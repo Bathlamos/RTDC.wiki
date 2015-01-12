@@ -1,8 +1,8 @@
 Ci-dessous est l'information concernant notre prochaine rencontre avec M. Mouttham. À ne pas confondre avec notre [[Sprint Planning]].
 
-* Date: 16 janvier 2015
-* Heure: 4:00 pm EST
-* Lieu: TBD (Probablement SITE 4-004 or 4-051)
+* **Date:** 16 janvier 2015
+* **Heure:** 4:00 pm EST
+* **Lieu:** TBD (Probablement SITE 4-004 or 4-051)
 
 # Agenda
 
