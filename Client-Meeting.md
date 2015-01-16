@@ -11,3 +11,6 @@ Ci-dessous est l'information concernant notre prochaine rencontre avec M. Moutth
 * Questions pour Alain
 * Description de projet pour SEG4910 (avant le 20 janvier), voir le point 12 de http://www.site.uottawa.ca/~tcl/seg4910-11/rules-e/
 * Autres?
+
+** [Plan](https://github.com/Bathlamos/RTDC/blob/master/wiki/doc/meeting/Meeting%20-%20Jan%2016.docx?raw=true) **
+
