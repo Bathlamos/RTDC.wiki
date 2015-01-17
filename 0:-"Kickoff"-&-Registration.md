@@ -10,6 +10,7 @@
 * **Customer:** No need to justify why the customer is qualified to the customer.
 * **Objectives:** Describe RTDC
 * **System:** Actors are Nurse and Unit Manager.
+* **System:** Add "Create account" use case for Unit Manager.
 * **System:** Describe scenarios also (not just use case diagram)
 * **System:** Add activity diagram
 * Describe Asterisk
