@@ -37,6 +37,7 @@
 * Just 1 Phase - No integration with Hospital Management System
 * Focus on learning S/W Development process
 * Review Project Plan to better fit the scrum approach?
+* _**Use Eclipse for server component**_
 
 -----
 
