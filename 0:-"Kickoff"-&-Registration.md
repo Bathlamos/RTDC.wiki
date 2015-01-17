@@ -1,5 +1,44 @@
 [Official Word Document](https://github.com/Bathlamos/RTDC/blob/master/wiki/doc/iteration1/RTDC%20-%20Iteration%201.docx?raw=true)
 
+## Additions / Modifications
+
+* Problem statement
+* Development process: SCRUM
+* Explain how you plan to evaluate your work: metrics, procedures
+* **Customer:** Customer is HealthNow. The application will be used at QCH and Montfort.
+* **Customer:** Silicon Valley & Ottawa instead of the name of the startups.
+* **Customer:** No need to justify why the customer is qualified to the customer.
+* **Objectives:** Describe RTDC
+* **System:** Actors are Nurse and Unit Manager.
+* **System:** Describe scenarios also (not just use case diagram)
+* **System:** Add activity diagram
+* Describe Asterisk
+* Describe Publish & Subscribe mechanism
+* Add QA objectives _(Keep in mind What's in scope vs out of scope)_
+ * Functionality (High-level)
+ * Performance (normal, stress)
+ * Scalability
+ * Availability
+ * Security
+* **Architecture:** 1 database _(important!)_
+* **Impact Assessment:** SITE will be responsible for the hardware
+* **Impact Assessment:** No distribution yet (iOS paragraph)
+* **Project Plan:** * Phase 1 only
+* **Project Plan:** * Gantt chart
+* **Project Plan:** * Milestones vs Deliverables
+* **Project Plan:** * Themes for each Sprint
+
+## Comments
+
+* Difference between project plan (milestone) and deliverables
+* Read SCRUM
+* Read papers on RTDC!!!
+* Just 1 Phase - No integration with Hospital Management System
+* Focus on learning S/W Development process
+* Review Project Plan to better fit the scrum approach?
+
+-----
+
 Iteration 0 consists of a first draft of the project definition, as described below. 
 
 # Project Definition Template
