@@ -34,6 +34,7 @@
 * Difference between project plan (milestone) and deliverables
 * Read SCRUM
 * Read papers on RTDC!!!
+* Read PHIPA
 * Just 1 Phase - No integration with Hospital Management System
 * Focus on learning S/W Development process
 * Review Project Plan to better fit the scrum approach?
