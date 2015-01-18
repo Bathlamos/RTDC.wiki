@@ -1,9 +1,8 @@
-_Ci-dessous se retrouve l'agenda de notre prochaine rencontre._ 
+_Ci-dessous se retrouve l'agenda de notre prochaine rencontre d'équipe._ 
 
-* **Sprint:** 3
-* **Date:** 14 janvier 2015
-* **Heure:** 7:30 pm EST (Philippe - 4:30 pm PST)
-* **Lieu:** Skype
+* **Date:** 20 janvier 2015
+* **Heure:** 2:30 pm
+* **Lieu:** SITE 4-051
 
 # Rétrospective
 
