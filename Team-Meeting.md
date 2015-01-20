@@ -12,6 +12,7 @@ _Ci-dessous se retrouve l'agenda de notre prochaine rencontre d'équipe._
 * 10 min - Couchbase: Pour et contre
 * 5 min - Statut du serveur
 * 5 min - Progrès SIP
+* 5 min - Logging mechanism ? (log4j)
 * 45 min 
  * Redistribution des rôles
  * Planification du projet dans le câdre de SCRUM
