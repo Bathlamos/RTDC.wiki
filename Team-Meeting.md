@@ -3,13 +3,22 @@ _Ci-dessous se retrouve l'agenda de notre prochaine rencontre d'équipe._
 * **Date:** 20 janvier 2015
 * **Heure:** 2:30 pm
 * **Lieu:** SITE 4-051
+* **Qui:** Olivier, Jonathan, Mathieu, Philippe, Nicolas
 
 # Rétrospective
 
-* 5 min - Bienvenue 
-* 3 min - Clés pour locaux (Nicolas)
-* 3 min - Commentaires sur les Mockups (Nicolas)
-* 2 min - Commentaires sur le [Project Definition](https://github.com/Bathlamos/RTDC/blob/master/wiki/doc/iteration1/RTDC%20-%20Iteration%201.docx?raw=true) (Voir [[0: "Kickoff" & Registration]]) (Nicolas)
+* 2 min - Bienvenue 
+* 1 min - Rappel: Clés pour locaux
+* 10 min - Couchbase: Pour et contre
+* 5 min - Statut du serveur
+* 5 min - Progrès SIP
+* 45 min 
+ * Redistribution des rôles
+ * Planification du projet dans le câdre de SCRUM
+ * Distribution des sections du documents (corrections)
+* Accès à GitHub (Prof. Amyot & M. Mouttham)
+ 
+
 * 5 min - Librairies Asterisk pour SIP  (Nicolas / Mathieu / Philippe)
 * 10 min - Explication de [Couchbase](http://www.couchbase.com/) (Philippe)
 
@@ -41,6 +50,3 @@ Tâches à accomplir d'ici mardi 20 janvier 2015 (date tentative)
  * Déterminer un temps de rencontre régulier parmi nous
  * Rédiger une liste de questions pour Alain
  * Préparer une document expliquant les derniers développements
-* _**Terminer un brouillon de la section Architecture ce soir**_
-* Daily Scrum Time
-* Bi-Weekly Sprint Meeting Time
