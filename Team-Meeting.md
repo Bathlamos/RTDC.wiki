@@ -17,10 +17,6 @@ _Ci-dessous se retrouve l'agenda de notre prochaine rencontre d'équipe._
  * Planification du projet dans le câdre de SCRUM
  * Distribution des sections du documents (corrections)
 * Accès à GitHub (Prof. Amyot & M. Mouttham)
- 
-
-* 5 min - Librairies Asterisk pour SIP  (Nicolas / Mathieu / Philippe)
-* 10 min - Explication de [Couchbase](http://www.couchbase.com/) (Philippe)
 
 # Plan
 
