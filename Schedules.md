@@ -10,7 +10,7 @@
 ![](https://github.com/Bathlamos/RTDC/blob/master/wiki/img/schedule/Mathieu.PNG)
 
 ## Olivier
-![](https://github.com/Bathlamos/RTDC/blob/master/wiki/img/schedule/Olivier.png)
+![](https://github.com/Bathlamos/RTDC/blob/master/wiki/img/schedule/Olivier.jpg)
 
 ## Jonathan
 ![](https://github.com/Bathlamos/RTDC/blob/master/wiki/img/schedule/Jonathan.png)
