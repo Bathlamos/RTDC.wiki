@@ -1,4 +1,4 @@
-[Official Word Document](https://github.com/Bathlamos/RTDC/blob/master/wiki/doc/iteration1/RTDC%20-%20Iteration%201.docx?raw=true)
+[Official PDF Document](https://github.com/Bathlamos/RTDC/blob/master/wiki/doc/iteration1/Project%20Definition%20v2.pdf?raw=true)
 
 ## Additions / Modifications
 
