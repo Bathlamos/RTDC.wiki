@@ -1,6 +1,6 @@
 Ci-dessous est l'information concernant notre prochaine rencontre avec M. Mouttham. À ne pas confondre avec notre [[Team Meeting]].
 
-* **Date:** Chaque vendredi
+* **Date:** Chaque lundi
 * **Heure:** 4:00 pm
 * **Lieu:** SITE 4-004
 * **Qui:** Olivier, Jonathan, Mathieu, Philippe, Nicolas, M. Mouttham, Prof. Amyot
