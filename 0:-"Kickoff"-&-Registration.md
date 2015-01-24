@@ -1,21 +1,9 @@
-[Official PDF Document](https://github.com/Bathlamos/RTDC/blob/master/wiki/doc/iteration1/Project%20Definition%20v2.pdf?raw=true)
+**[Official PDF Document](https://github.com/Bathlamos/RTDC/blob/master/wiki/doc/iteration1/Project%20Definition%20v2.pdf?raw=true)**
 
-## Additions / Modifications
+## Comments
 
-* Problem statement
-* Explain how you plan to evaluate your work: metrics, procedures
-* **System:** Add activity diagram
-* Describe Publish & Subscribe mechanism
-* Add QA objectives _(Keep in mind What's in scope vs out of scope)_
- * Functionality (High-level)
- * Performance (normal, stress)
- * Scalability
- * Availability
- * Security
 * **Project Plan:** Gantt chart
 * Read PHIPA
-
-## Prof. Peyton Comments:
 
 **Impact Assessment**
 
