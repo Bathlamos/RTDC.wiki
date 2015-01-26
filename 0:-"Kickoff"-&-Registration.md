@@ -5,15 +5,6 @@
 * **Project Plan:** Gantt chart
 * Read PHIPA
 
-**Impact Assessment**
-
-A clearer discussion of responsibilities and liabilities between you and the customer needs to be defined.  I suggest you deliver the code to the customer "as-is" and have them bear responsibility for liabilities associated not only with health information but also patient safety.
-
-Financial Impact
-What resources (Financial and human) will the customer need to maintain and run the system when it is completed and deployed ... without you .. versus ... with you.  Estimate on an ongoing annual or monthly basis.
-
-What is the expected ROI on the system?  How much money could hospitals save?  (just a rough estimate .. e.g if your system resulted in only a 1% improvement in bed allocation .. how much money does the hospital save)
-
 -----
 
 Iteration 0 consists of a first draft of the project definition, as described below. 
