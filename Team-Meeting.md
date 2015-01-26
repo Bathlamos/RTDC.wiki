@@ -8,5 +8,5 @@ _Ci-dessous se retrouve l'agenda de notre prochaine rencontre d'équipe._
 # Agenda
 
 * Diviser les tâches pour les prochaines semaines
-* Discuter les problèmes de confidentialité avec Couchbase
+* Discuter des problèmes de confidentialité possibles avec Couchbase
 * Discuter des sénarios de cas d'utilisations pour le client
