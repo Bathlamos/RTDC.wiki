@@ -14,10 +14,10 @@ Below are some important dates for the Winter Semester. Make sure to check [Prof
 
 # Team
 
-| Name | Student Number | Email |
-|---|---|---|
-| Olivier Clermont | 6445938 | ocler043@uottawa.ca |
-| Jonathan Ermel | 6408238 | jerme043@uottawa.ca |
-| Mathieu Fortin-Boulay | 6571541 | mfort059@uottawa.ca |
-| Philippe Legault | 6376254 | plega060@uottawa.ca |
-| Nicolas Ménard | 6357275 | nmena080@uottawa.ca |
+| Name |
+|---|
+| Olivier Clermont |
+| Jonathan Ermel | 
+| Mathieu Fortin-Boulay |
+| Philippe Legault | 
+| Nicolas Ménard |
