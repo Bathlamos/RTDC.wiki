@@ -2,3 +2,4 @@
 - Avoir une version française pour la démo à Montfort à Noël
 - Vérifier si usager recevant l'appel est connecté et afficher message si non
 - Ordre des colonnes dans le capacity overview est pas le même que dans la fenêtre d'édition des capacités
+- Bug en changeant le target dans Edit action
