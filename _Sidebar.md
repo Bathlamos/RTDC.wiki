@@ -2,7 +2,6 @@
 
 **Administratif**
 
-* [[Client Meeting]]
 * [[Schedules]]
 * [[References]]
 * ­­[[July 28th Meeting]]
