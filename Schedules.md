@@ -1,5 +1,3 @@
-# Winter Schedule
-
 ## Nicolas
 ![](https://github.com/Bathlamos/RTDC/blob/master/wiki/img/schedule/Horaire_Nicolas.png)
 
